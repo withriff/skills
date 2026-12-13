@@ -1,0 +1,13 @@
+{
+  "name": "riff",
+  "displayName": "Riff",
+  "version": "0.1.0",
+  "description": "Plan, make, publish and review Meta ads and Instagram posts with Riff",
+  "author": {
+    "name": "Riff",
+    "url": "https://riff-ai.fly.dev"
+  },
+  "homepage": "https://riff-ai.fly.dev",
+  "icon": "./assets/riff-logo.png",
+  "keywords": ["riff", "meta ads", "instagram", "creative", "performance marketing", "ugc"]
+}

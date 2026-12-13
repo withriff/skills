@@ -1,0 +1,14 @@
+{
+  "name": "riff",
+  "owner": {
+    "name": "Riff"
+  },
+  "description": "Plan, make, publish and review Meta ads and Instagram posts with Riff",
+  "plugins": [
+    {
+      "name": "riff",
+      "source": "./",
+      "description": "Plan, make, publish and review Meta ads and Instagram posts with Riff"
+    }
+  ]
+}
