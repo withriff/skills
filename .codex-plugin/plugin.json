@@ -1,0 +1,32 @@
+{
+  "name": "riff",
+  "version": "0.1.0",
+  "description": "Plan, make, publish and review Meta ads and Instagram posts with Riff",
+  "author": {
+    "name": "Riff",
+    "url": "https://riff-ai.fly.dev"
+  },
+  "homepage": "https://riff-ai.fly.dev",
+  "repository": "https://github.com/withriff/skills",
+  "license": "MIT",
+  "keywords": ["riff", "meta ads", "instagram", "creative", "performance marketing", "ugc"],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "Riff",
+    "shortDescription": "Meta ads and Instagram posts",
+    "longDescription": "Riff connects Codex to your Riff workspace: brands, creatives, videos, your Meta ad account, the content planner and performance. Plan a test across angles, make and publish ads (always created paused), post trial reels, and run a weekly review of what to scale, stop and make next. Anything that spends money asks you first.",
+    "developerName": "Riff",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://riff-ai.fly.dev",
+    "defaultPrompt": [
+      "Review how my ads did the last two weeks",
+      "Plan a test for two new angles",
+      "Post this video as a trial reel tomorrow"
+    ],
+    "brandColor": "#5B5CF6",
+    "composerIcon": "./assets/riff-icon.svg",
+    "logo": "./assets/riff-logo.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "riff",
+  "displayName": "Riff",
+  "version": "0.1.0",
+  "description": "Plan, make, publish and review Meta ads and Instagram posts with Riff",
+  "author": {
+    "name": "Riff"
+  },
+  "publisher": "Riff",
+  "homepage": "https://riff-ai.fly.dev",
+  "repository": "https://github.com/withriff/skills",
+  "license": "MIT",
+  "logo": "./assets/riff-logo.png",
+  "keywords": ["riff", "meta ads", "instagram", "creative", "performance marketing", "ugc"],
+  "mcpServers": {
+    "riff": {
+      "url": "https://riff-ai.fly.dev/mcp"
+    }
+  }
+}

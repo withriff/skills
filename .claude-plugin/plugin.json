@@ -8,6 +8,14 @@
     "url": "https://riff-ai.fly.dev"
   },
   "homepage": "https://riff-ai.fly.dev",
+  "repository": "https://github.com/withriff/skills",
+  "license": "MIT",
   "icon": "./assets/riff-logo.png",
-  "keywords": ["riff", "meta ads", "instagram", "creative", "performance marketing", "ugc"]
+  "keywords": ["riff", "meta ads", "instagram", "creative", "performance marketing", "ugc"],
+  "mcpServers": {
+    "riff": {
+      "type": "http",
+      "url": "https://riff-ai.fly.dev/mcp"
+    }
+  }
 }

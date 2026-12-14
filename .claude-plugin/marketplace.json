@@ -1,14 +1,21 @@
 {
   "name": "riff",
   "owner": {
-    "name": "Riff"
+    "name": "Riff",
+    "url": "https://riff-ai.fly.dev"
   },
   "description": "Plan, make, publish and review Meta ads and Instagram posts with Riff",
   "plugins": [
     {
       "name": "riff",
       "source": "./",
-      "description": "Plan, make, publish and review Meta ads and Instagram posts with Riff"
+      "description": "Plan, make, publish and review Meta ads and Instagram posts with Riff",
+      "version": "0.1.0",
+      "skills": [
+        "./skills/plan-meta-test",
+        "./skills/review-performance",
+        "./skills/trial-reels"
+      ]
     }
   ]
 }

@@ -1,9 +1,9 @@
-# Riff for Claude
+# Riff for Claude, Codex and Cursor
 
-Plan, make, publish and review Meta ads and Instagram posts from Claude, with
+Plan, make, publish and review Meta ads and Instagram posts from your AI, with
 [Riff](https://riff-ai.fly.dev).
 
-The plugin connects Claude to your Riff workspace and adds playbooks for the work
+The plugin connects your AI to your Riff workspace and adds playbooks for the work
 around the tools.
 
 ## Install
@@ -11,19 +11,29 @@ around the tools.
 In Claude Code:
 
 ```
-/plugin marketplace add guidsen/riff
+/plugin marketplace add withriff/skills
 /plugin install riff@riff
 ```
 
-The first time Claude uses Riff, your browser opens to sign in to your workspace.
+In Codex:
+
+```bash
+codex plugin marketplace add withriff/skills
+```
+
+then type `/plugins` in `codex` and install Riff.
+
+Cursor and other agents: see [INSTALL.md](./INSTALL.md).
+
+The first time your AI uses Riff, your browser opens to sign in to your workspace.
 
 ## What you get
 
 **The Riff connection.** Brands, creatives, videos, the Meta ad account, the content
-planner and performance, as tools Claude can use. Ads are always created paused, and
+planner and performance, as tools your AI can use. Ads are always created paused, and
 anything that spends money asks you first.
 
-**Skills.** Claude picks them up when the task calls for one.
+**Skills.** Your AI picks them up when the task calls for one.
 
 | Skill | Use it for |
 | --- | --- |
